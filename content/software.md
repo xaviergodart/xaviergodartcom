@@ -39,4 +39,14 @@ It works similarly as processing or p5js but it does all the rendering as text. 
 
 ![Sektron](https://raw.githubusercontent.com/emprcl/sektron/refs/heads/main/docs/screenshot.png)
 
+<br/>
+
+## Spor
+
+[**Spor**](https://empr.cl/spor/) is a simple, automatic versioning tool for exploratory work, that runs in the terminal.
+
+It records a snapshot of your project every time something changes, so you can jump back to any moment and branch off in a new direction. Think of it as infinite undo for your whole project.
+
+![Spor](https://raw.githubusercontent.com/emprcl/spor/refs/heads/main/docs/screenshot.png)
+
 </section>
