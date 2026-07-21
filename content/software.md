@@ -43,10 +43,10 @@ It works similarly as processing or p5js but it does all the rendering as text. 
 
 ## Spor
 
-[**Spor**](https://empr.cl/spor/) is a simple, automatic versioning tool for exploratory work, that runs in the terminal.
+[**Spor**](https://empr.cl/spor/) is infinite undo for your whole project.
 
-It records a snapshot of your project every time something changes, so you can jump back to any moment and branch off in a new direction. Think of it as infinite undo for your whole project.
+It watches your files while you work and saves a snapshot every time something changes, so every past state is recoverable. Unlike an editor's undo, it spans every file at once, persists across editors and reboots, has no step limit, and lets you jump back to an earlier state and continue from there in a different direction without losing the path you came from.
 
-![Spor](https://raw.githubusercontent.com/emprcl/spor/refs/heads/main/docs/screenshot.png)
+![Spor](https://raw.githubusercontent.com/emprcl/spor/refs/heads/main/docs/tui.png)
 
 </section>
