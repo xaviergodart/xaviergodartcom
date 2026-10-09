@@ -4,7 +4,7 @@ slug = "about"
 template = "page.html"
 +++
 
-I'm a musician and software engineer from Bordeaux, France.
+I'm a musician, photographer and software engineer from Bordeaux, France.
 
 If you're interested, take a look at my **[resume](/resume)**.
 
