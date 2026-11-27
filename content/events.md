@@ -10,7 +10,7 @@ template = "page.html"
 
 ## Upcoming
 
-No upcoming events.
+- 2026-12-18 **Bordeaux, FR** (Mortuaire) <br/> <sup><sub>*@ The Black Cat Pub w/ OTDHR, Makinoise, Chemtrails*</sup></sub>
 
 <br/>
 

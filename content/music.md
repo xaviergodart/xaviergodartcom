@@ -48,7 +48,7 @@ template = "page.html"
 
 <p>Bass since 2021. Death Metal.</p>
 
-<img src="https://f4.bcbits.com/img/a1910147101_10.jpg"/>
+<img src="https://f4.bcbits.com/img/a3163889956_10.jpg"/>
 
 <a href="mailto:mortuairebdx@gmail.com">email</a> &#x2022;
 <a href="https://mortuairebdx.bandcamp.com/">bandcamp</a> &#x2022;
@@ -58,6 +58,7 @@ template = "page.html"
 
 #### Releases
 
+- <a href="https://mortuairebdx.bandcamp.com/album/fl-au-du-cosmos">Fléau du Cosmos (2026)</a>
 - <a href="https://mortuairebdx.bandcamp.com/album/monde-vide">Monde Vide (2025)</a>
 - <a href="https://mortuairebdx.bandcamp.com/album/ep-i">EP I (2022)</a>
 
